@@ -1,0 +1,13 @@
+    */
+      public readonly ServerProtocol : string = 'http';
+      // Azure container instance
+      // public readonly ServerName : string = 'tobiaswebapigr00.swedencentral.azurecontainer.io';
+      // VM container instance
+      public readonly ServerName : string = 'tobiasgr06h23.northeurope.cloudapp.azure.com';
+      // Container stack internal communication may not work because of CORS, so use FQDN instead
+      // public readonly ServerName : string = 'webapi';
+      public readonly ServerPort : string = '8080';
+
+    /*
+      Create the Web API Server Root Url (base path)
+    */
